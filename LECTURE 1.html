@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virat Kohli Fan Page</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: url('https://staticg.sportskeeda.com/editor/2023/01/4f4f6-16732818271958-1920.jpg') no-repeat center center fixed;
+            background-size: cover;
+            color: #000;
+        }
+
+        .navbar {
+            position: sticky;
+            top: 0;
+            background-color: rgba(52, 58, 64, 0.95);
+            padding: 10px 20px;
+            display: flex;
+            justify-content: flex-start;
+            z-index: 1000;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin-right: 20px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        .navbar a:hover {
+            color: #ffc107;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            margin: 20px;
+            gap: 20px;
+        }
+
+        .main-content {
+            flex: 3;
+            min-width: 300px;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0, 128, 0, 0.3);
+        }
+
+        aside {
+            flex: 1;
+            min-width: 250px;
+            background-color: rgba(21, 131, 107, 0.9);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        aside h3 {
+            margin-top: 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #007bff;
+            color: white;
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: #28a745;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+            margin-top: 20px;
+        }
+
+        button:hover {
+            background-color: #218838;
+        }
+
+        footer {
+            text-align: center;
+            background-color: rgba(52, 58, 64, 0.9);
+            color: white;
+            padding: 15px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+        <a href="https://www.bing.com/news/search?q=Virat" target="_blank">Home</a>
+        <a href="https://www.espncricinfo.com/cricketers/virat-kohli-253802" target="_blank">About</a>
+        <a href="https://en.wikipedia.org/wiki/Virat_Kohli" target="_blank">Virat Wiki</a>
+        <a href="https://one8.com/" target="_blank">Contact</a>
+    </div>
+
+    <div class="container">
+        <div class="main-content">
+            <h1>Virat Kohli Fan Page</h1>
+            <p>
+                Virat Kohli is one of the most talented and passionate cricketers in the world. Known for his aggressive
+                batting style, sharp cricketing mind, and strong leadership, he has played a key role in many of India's
+                victories.
+            </p>
+
+            <h2>Top Achievements</h2>
+            <ol>
+                <li>Most Centuries in ODI Cricket (50+), surpassing Sachin Tendulkar's record.</li>
+                <li>Only player to win Player of the Tournament in T20 World Cups twice (2014, 2016).</li>
+                <li>Fastest to 8,000, 9,000, 10,000, 11,000 and 12,000 ODI runs.</li>
+                <li>Most runs in a single IPL season – 973 runs in 2016 with 4 centuries.</li>
+                <li>Most double centuries by an Indian Test captain (7).</li>
+                <li>First cricketer to score over 4000 runs in T20 Internationals.</li>
+                <li>Led India to World Test Championship Final (2021) and historic series wins in Australia.</li>
+                <li>Named Wisden Cricketer of the Decade (2010–2019).</li>
+                <li>Awarded Padma Shri in 2017 for his contribution to Indian sports.</li>
+                <li>Won all three major ICC Awards in 2018: Cricketer of the Year, ODI Player, and Test Player.</li>
+            </ol>
+
+            <h2>Virat Kohli's Career Stats</h2>
+            <table>
+                <tr>
+                    <th>Format</th>
+                    <th>Matches</th>
+                    <th>Runs</th>
+                    <th>Average</th>
+                    <th>100s</th>
+                    <th>50s</th>
+                </tr>
+                <tr>
+                    <td>Test</td>
+                    <td>113</td>
+                    <td>8848</td>
+                    <td>49.15</td>
+                    <td>29</td>
+                    <td>30</td>
+                </tr>
+                <tr>
+                    <td>ODI</td>
+                    <td>292</td>
+                    <td>13848</td>
+                    <td>58.67</td>
+                    <td>50</td>
+                    <td>72</td>
+                </tr>
+                <tr>
+                    <td>T20I</td>
+                    <td>117</td>
+                    <td>4037</td>
+                    <td>51.75</td>
+                    <td>1</td>
+                    <td>37</td>
+                </tr>
+            </table>
+
+            <button
+                onclick="alert('CONGRATS🎉YOU ARE A TRUE FAN🤩!'); window.open('https://www.instagram.com/virat.kohli/', '_blank');">
+                Click Me
+            </button>
+
+        </div>
+
+        <aside>
+            <h3>Admin Section</h3>
+            <p>Only authorized users can edit this page.</p>
+            <ul>
+                <li>Edit Content</li>
+                <li>Manage Users</li>
+                <li>View Reports</li>
+            </ul>
+        </aside>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <a href="sess.html" style="color: rgb(156, 6, 6); text-decoration: none;">
+            &copy; 2025 Virat Kohli Fan Page. All rights reserved.
+
+        </a>
+    </footer>
+
+
+</body>
+
+</html>

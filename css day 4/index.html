@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pagination</title>
+    <style>
+        a {
+            padding: 10px 13px;
+            text-decoration: none;
+            border: 2px solid;
+        }
+
+        .pagination {
+            padding: 20px 12px;
+            margin: 4px;
+        }
+
+        .pages {
+            display: none;
+        }
+        .page1 {max-height: fit-content;
+            display: flex;
+        }
+        .pages h1 {
+            color: #333;
+            font-size: 24px;
+        }
+        .pages p {
+            color: #666;
+            font-size: 16px;
+        }
+        .pagination img {
+            width: 30px;
+            height: 30px;
+            margin: 0 5px;
+            vertical-align: middle;
+        }
+        .pagination a {
+            color: #000;
+            background-color: #f0f0f0;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+        .pagination a:hover {
+            background-color: #ddd;
+        }
+        .pagination a:active {
+            background-color: #ccc;
+        }
+
+        .pages:target {
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="pages" id="page1">
+        <h1>Page 1</h1>
+        <p>This is the content of page 1.</p>
+    </div>
+    <div class="pages" id="page2">
+        <h1>Page 2</h1>
+        <p>This is the content of page 2.</p>
+    </div>
+    <div class="pages" id="page3">
+        <h1>Page 3</h1>
+        <p>This is the content of page 3.</p>
+    </div>
+    <div class="pages" id="page4">
+        <h1>Page 4</h1>
+        <p>This is the content of page 4.</p>
+    </div>
+
+
+    <div class="pagination">
+        <a href="#page1">1</a>
+        <img src="https://tse1.mm.bing.net/th/id/OIP.zARmOoJpCoeKw1LLNITEvgHaD4?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+        <a href="#page2">2</a>
+        <img src="https://tse1.mm.bing.net/th/id/OIP.nS5Sc4Y_5BdZpNJbVWoueAHaEl?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="">    
+        <a href="#page3">3</a>
+        <img src="https://i.pinimg.com/originals/9f/b1/a8/9fb1a85fde6bef178bc59fd569d8b404.png" alt="">        
+        <a href="#page4">4</a>
+        <img src="https://th.bing.com/th/id/R.6d3063123705ea2dc8476264c438547f?rik=kDgDlrP1xBP4Ow&riu=http%3a%2f%2fpluspng.com%2fimg-png%2fpng-hd-of-car-ferrari-sergio-png-hd-farrari-hd-png-1205.png&ehk=If1iEggiBCXdo1A3j0QhkH2%2fryea774E1qxY9LOu598%3d&risl=&pid=ImgRaw&r=0" alt="">
+    </div>
+    
+
+
+</body>

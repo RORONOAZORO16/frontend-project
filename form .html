@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form with Map</title>
+    <style>
+        body {
+            font-family: 'Lucida Sans', sans-serif;
+            background-color: bisque;
+            text-align: center;
+        }
+        .form-container {
+            width: 400px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        iframe {
+            margin-top: 30px;
+            border: 2px solid #555;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="form-container">
+        <h1>Registration Form</h1>
+        <form action="sess.html" target="outputFrame">
+            <div>
+                <label>Username:</label>
+                <input type="text" name="name" placeholder="Please enter your name">
+            </div><br>
+
+            <div>
+                <label>Email:</label>
+                <input type="text" name="Email" placeholder="Please enter your Email">
+            </div><br>
+
+            <div>
+                <label>Contact:</label>
+                <input type="tel" name="Contact" placeholder="Please enter your Contact">
+            </div><br>
+
+            <div>
+                <label>Gender:</label>
+                <input type="radio" name="gender" value="Male"> Male
+                <input type="radio" name="gender" value="Female"> Female
+            </div><br>
+
+            <div>
+                <label>Subjects:</label><br>
+                <input type="checkbox" name="subject" value="AI & ML"> AI & ML
+                <input type="checkbox" name="subject" value="Data Science"> Data Science
+                <input type="checkbox" name="subject" value="Big Data"> Big Data
+                <input type="checkbox" name="subject" value="Blockchain development"> Blockchain development
+            </div><br>
+
+            <div>
+                <label>Stream:</label>
+                <select name="stream">
+                    <option value="">--Select Stream--</option>
+                    <option value="Data Science">Data Science</option>
+                    <option value="AI and Machine Learning">AI and Machine Learning</option>
+                    <option value="Blockchain development">Blockchain development</option>
+                </select>
+            </div><br>
+
+            <div>
+                <label>Comment here:</label>
+                <textarea name="Comment" cols="30" rows="4" placeholder="Please enter your comment"></textarea>
+            </div><br>
+
+            <div>
+                <button type="submit">Click here to submit</button>
+            </div>
+        </form>
+    </div>
+
+    <!-- Bing Map Iframe for Mumbai University -->
+    
+    <iframe style="border: #555;"
+     src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15083.374585265836!2d72.85044759504953!3d19.070610828531343!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c8e35b9b563b%3A0x684968927a575419!2sMUMBAI%20UNIVERSITY%2C%20Kolivery%20Village%2C%20Kalina%2C%20Santacruz%20East%2C%20Mumbai%2C%20Maharashtra%20400098!5e0!3m2!1sen!2sin!4v1749383808079!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+     <br>
+
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/GDafe82FI-E?si=96gecPPQHwvve3nr" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+    <marquee style="background-color: red;font-style: oblique ; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;" direction="margin-right">ENTER THE FORM AND GET ADMISSION IN THE BEST UNIVERSITY</marquee>
+     
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CarVerse - Supercar Dashboard</title>
+  
+  <link rel="stylesheet" href="new2.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">
+      <img src="carverse_logo_transparent.png" alt="CarVerse Logo" />
+    </div>
+    <ul class="nav-links">
+      <li><a href="#" class="active">Home</a></li>
+      <li><a href="#">Brands</a></li>
+      <li><a href="#">Deals</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+    <button id="theme-toggle">🌙</button>
+  </nav>
+
+  <!-- Dashboard Layout -->
+  <div class="dashboard">
+    
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <h2>Car Brands</h2>
+      <ul>
+        <li><a href="#bmw">BMW</a></li>
+        <li><a href="#mclaren">McLaren</a></li>
+        <li><a href="#pagani">Pagani</a></li>
+        <li><a href="#lamborghini">Lamborghini</a></li>
+      </ul>
+    </div>
+
+    <!-- Main Section -->
+    <div class="main">
+
+      <!-- BMW -->
+      <div class="widget" id="bmw">
+        <iframe src="https://www.youtube.com/embed/FbTBRYl66XQ?autoplay=1&mute=1&loop=1&playlist=FbTBRYl66XQ" title="BMW Video"></iframe>
+        <div class="info-overlay">
+          <h3>BMW</h3>
+          <p><strong>Engine:</strong> 3.0L Twin-Turbo I6</p>
+          <p><strong>Horsepower:</strong> 503 HP</p>
+          <p><strong>0–100 km/h:</strong> 3.8 sec</p>
+          <p><strong>Price:</strong> ₹1.50 Cr</p>
+        </div>
+      </div>
+
+      <!-- McLaren -->
+      <div class="widget" id="mclaren">
+        <iframe src="https://www.youtube.com/embed/9QNEa9g_MBU?autoplay=1&mute=1&loop=1&playlist=9QNEa9g_MBU" title="McLaren Video"></iframe>
+        <div class="info-overlay">
+          <h3>McLaren</h3>
+          <p><strong>Engine:</strong> 4.0L V8 Twin-Turbo</p>
+          <p><strong>Horsepower:</strong> 710 HP</p>
+          <p><strong>0–100 km/h:</strong> 2.9 sec</p>
+          <p><strong>Price:</strong> ₹3.50 Cr</p>
+        </div>
+      </div>
+
+      <!-- Pagani -->
+      <div class="widget" id="pagani">
+        <iframe src="https://www.youtube.com/embed/KWxViFSqgZA?autoplay=1&mute=1&loop=1&playlist=KWxViFSqgZA" title="Pagani Video"></iframe>
+        <div class="info-overlay">
+          <h3>Pagani</h3>
+          <p><strong>Engine:</strong> 6.0L V12 Twin-Turbo</p>
+          <p><strong>Horsepower:</strong> 720 HP</p>
+          <p><strong>0–100 km/h:</strong> 2.8 sec</p>
+          <p><strong>Price:</strong> ₹18 Cr</p>
+        </div>
+      </div>
+
+      <!-- Lamborghini -->
+      <div class="widget" id="lamborghini">
+        <iframe src="https://www.youtube.com/embed/CjUUbavRMuk?autoplay=1&mute=1&loop=1&playlist=CjUUbavRMuk" title="Lamborghini Video"></iframe>
+        <div class="info-overlay">
+          <h3>Lamborghini</h3>
+          <p><strong>Engine:</strong> 5.2L V10</p>
+          <p><strong>Horsepower:</strong> 631 HP</p>
+          <p><strong>0–100 km/h:</strong> 3.1 sec</p>
+          <p><strong>Price:</strong> ₹3.80 Cr</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Theme Toggle Script -->
+  <script>
+    document.getElementById('theme-toggle').onclick = function () {
+      document.body.classList.toggle('dark');
+      this.textContent = document.body.classList.contains('dark') ? '☀️' : '🌙';
+    };
+  </script>
+
+</body>
+</html>

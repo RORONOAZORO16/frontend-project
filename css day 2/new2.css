@@ -1,0 +1,356 @@
+/* ======= RESET ======= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f4f7fa;
+  color: #1c1c1e;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* ======= NAVBAR ======= */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #121212;
+  padding: 5px 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  flex-wrap: wrap;
+}
+
+/* Logo container */
+.logo-container {
+  height: 100px;
+  background-color: #000;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+}
+
+/* Logo image */
+.logo {
+  height: 100%;
+  width: auto;
+  object-fit: contain;
+  border-radius: 6px;
+  margin-right: 20px;
+  background-color: transparent;
+}
+
+/* ======= NAV LINKS ======= */
+.nav-links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  flex-wrap: wrap;
+}
+
+.nav-links li a {
+  color: #fff;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: all 0.3s;
+  font-weight: 500;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+  background-color: #fff;
+  color: #121212;
+}
+
+/* ======= DASHBOARD LAYOUT ======= */
+.dashboard {
+  display: flex;
+  height: auto;
+  flex-wrap: wrap;
+}
+
+/* ======= SIDEBAR ======= */
+.sidebar {
+  width: 240px;
+  background: linear-gradient(180deg, #121a2c, #1f2937);
+  color: #fff;
+  padding: 30px 20px;
+  box-shadow: 2px 0 10px rgba(0,0,0,0.2);
+}
+
+.sidebar h2 {
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+  color: #ffcc00;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar ul li a {
+  color: #ddd;
+  display: block;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  transition: background 0.3s;
+}
+
+.sidebar ul li a:hover {
+  background-color: #ffcc00;
+  color: #000;
+  opacity: 0.9;
+}
+
+/* ======= MAIN SECTION ======= */
+.main {
+  flex: 1;
+  background-color: rgb(255, 225, 1);
+  padding: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+  overflow-y: auto;
+}
+
+/* ======= CAR CARD / WIDGET ======= */
+.widget {
+  position: relative;
+  height: 600px;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(57, 56, 56, 0.15);
+  transition: transform 0.3s ease;
+  background-color: #111;
+}
+
+.widget:hover {
+  transform: translateY(-4px);
+}
+
+/* For local video backgrounds */
+.widget video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.4);
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Overlay info */
+.widget .info-overlay {
+  position: relative;
+  z-index: 2;
+  padding: 20px;
+  color: #fff;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: linear-gradient(to top, rgba(0,0,0,0.3), rgba(95, 93, 93, 0.2));
+}
+
+.widget .info-overlay h3 {
+  font-size: 1.5rem;
+  margin-bottom: 12px;
+}
+
+.widget .info-overlay p {
+  margin: 6px 0;
+  font-size: 0.95rem;
+}
+
+.widget .info-overlay p strong {
+  color: #ff4d6d;
+}
+
+/* ======= DARK MODE ======= */
+body.dark {
+  background-color: #121212;
+  color: #eee;
+}
+
+body.dark .main {
+  background-color: rgba(110, 99, 14, 0.08);
+}
+
+body.dark .widget {
+  background-color: #383030;
+  color: #eee;
+}
+
+body.dark .sidebar {
+  background: linear-gradient(180deg, #1c1c2b, #2a2f45);
+}
+
+body.dark .navbar,
+body.dark .nav-links li a:hover,
+body.dark .nav-links li a.active {
+  background-color: #17161b;
+  color: #fff;
+}
+
+body.dark .sidebar h2 {
+  color: #cda700;
+}
+
+/* ======= RESPONSIVE DESIGN ======= */
+@media (max-width: 1024px) {
+  .dashboard {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px;
+  }
+
+  .sidebar ul {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding: 0;
+  }
+
+  .sidebar ul li {
+    flex: 1 1 40%;
+  }
+
+  .sidebar ul li a {
+    margin-bottom: 0;
+    padding: 8px 12px;
+  }
+
+  .main {
+    padding: 20px;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  }
+
+  .widget {
+    height: 400px;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    padding-top: 10px;
+  }
+
+  .nav-links li a {
+    width: 100%;
+  }
+
+  .sidebar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .main {
+    grid-template-columns: 1fr;
+    padding: 16px;
+  }
+
+  .widget {
+    height: 350px;
+  }
+
+  .logo-container {
+    height: auto;
+    padding: 10px;
+  }
+
+  .logo {
+    height: 60px;
+    margin-right: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px 15px;
+  }
+
+  .logo-container {
+    height: auto;
+    padding: 10px 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .logo {
+    height: 50px;
+    max-width: 100%;
+    object-fit: contain;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+    width: 100%;
+  }
+
+  .nav-links li {
+    flex: 1 1 45%;
+    text-align: center;
+  }
+
+  .nav-links li a {
+    font-size: 0.9rem;
+    padding: 6px 10px;
+    width: 100%;
+  }
+
+  .sidebar {
+    padding: 15px 10px;
+  }
+
+  .sidebar h2 {
+    font-size: 1rem;
+  }
+
+  .sidebar ul li a {
+    font-size: 0.9rem;
+  }
+
+  .main {
+    padding: 12px;
+  }
+
+  .widget {
+    height: 300px;
+  }
+
+  .widget .info-overlay h3 {
+    font-size: 1.2rem;
+  }
+
+  .widget .info-overlay p {
+    font-size: 0.85rem;
+  }
+}

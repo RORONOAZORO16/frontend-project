@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Registration Form with Map</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: url('https://www.hindustantimes.com/rf/image_size_960x540/HT/p2/2017/07/18/Pictures/mumbai-university-convocation-hall-photo-uttamchandani-ritesh_5c01579a-6ba7-11e7-90b5-ba41537c464e.JPG') no-repeat center center/cover;
+      min-height: 100vh;
+      padding: 0;
+    }
+
+    header {
+      background-color: rgba(32, 235, 83, 0.4);
+      border-top: 2px solid rgb(44, 25, 25);
+      border-bottom: 3px solid rgb(9, 29, 9);
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #005a66(0, 0, 0, 0.9);
+      padding: 10px 20px;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #ffcc00;
+    }
+
+    .form-container {
+      background: rgba(255, 255, 255, 0.7);
+      max-width: 600px;
+      margin: 40px auto;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    .form-container h1 {
+      margin-bottom: 20px;
+      color: #333;
+      text-align: center;
+    }
+
+    form div {
+      margin-bottom: 15px;
+      text-align: left;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: 500;
+      color: #333;
+    }
+
+    input[type="text"],
+    input[type="tel"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #aaa;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+
+    input[type="radio"],
+    input[type="checkbox"] {
+      margin-right: 5px;
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    button {
+      padding: 10px 20px;
+      background-color: #4070f4;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: 500;
+    }
+
+    button:hover {
+      background-color: #265df2;
+    }
+
+    iframe {
+      margin: 40px auto 20px;
+      display: block;
+      border: 2px solid #555;
+      border-radius: 10px;
+      max-width: 90%;
+    }
+
+    marquee {
+      background-color: red;
+      color: white;
+      font-style: oblique;
+      font-weight: 600;
+      padding: 10px;
+      border-radius: 8px;
+      margin: 30px auto;
+      text-align: center;
+    }
+
+    footer {
+      background-color: rgba(0, 0, 0, 0.8);
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    footer h2 {
+      margin-bottom: 15px;
+      font-size: 20px;
+    }
+
+    footer p {
+      margin: 5px 0;
+    }
+
+    footer a {
+      color: #4dabf7;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to Mumbai University Admission Portal</h1>
+  </header>
+
+  <nav>
+    <a href="#form">Registration</a>
+    <a href="#map">Location</a>
+    <a href="#video">Campus Tour</a>
+  </nav>
+
+  <div class="form-container" id="form">
+    <h1>Registration Form</h1>
+    <form action="sess.html" target="outputFrame">
+      <div>
+        <label>Username:</label>
+        <input type="text" name="name" placeholder="Please enter your name">
+      </div>
+
+      <div>
+        <label>Email:</label>
+        <input type="text" name="Email" placeholder="Please enter your Email">
+      </div>
+
+      <div>
+        <label>Contact:</label>
+        <input type="tel" name="Contact" placeholder="Please enter your Contact">
+      </div>
+
+      <div>
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+      </div>
+
+      <div>
+        <label>Subjects:</label>
+        <input type="checkbox" name="subject" value="AI & ML"> AI & ML
+        <input type="checkbox" name="subject" value="Data Science"> Data Science
+        <input type="checkbox" name="subject" value="Big Data"> Big Data
+        <input type="checkbox" name="subject" value="Blockchain development"> Blockchain development
+      </div>
+
+      <div>
+        <label>Stream:</label>
+        <select name="stream">
+          <option value="">--Select Stream--</option>
+          <option value="Data Science">Data Science</option>
+          <option value="AI and Machine Learning">AI and Machine Learning</option>
+          <option value="Blockchain development">Blockchain development</option>
+        </select>
+      </div>
+
+      <div>
+        <label>Comment here:</label>
+        <textarea name="Comment" cols="30" rows="4" placeholder="Please enter your comment"></textarea>
+      </div>
+
+      <div style="text-align: center;">
+        <button type="submit">Click here to submit</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- Map iframe -->
+  <iframe id="map"
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15083.374585265836!2d72.85044759504953!3d19.070610828531343!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c8e35b9b563b%3A0x684968927a575419!2sMUMBAI%20UNIVERSITY%2C%20Kolivery%20Village%2C%20Kalina%2C%20Santacruz%20East%2C%20Mumbai%2C%20Maharashtra%20400098!5e0!3m2!1sen!2sin!4v1749383808079!5m2!1sen!2sin"
+    width="600" height="450" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+
+  <!-- YouTube Video -->
+  <iframe id="video" width="560" height="315" 
+    src="https://www.youtube.com/embed/GDafe82FI-E?si=96gecPPQHwvve3nr" 
+    title="YouTube video player" frameborder="0" 
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+  </iframe>
+
+  <!-- Scrolling Banner -->
+  <marquee> 🚀 ENTER THE FORM AND GET ADMISSION IN THE BEST UNIVERSITY WITH TOP FACULTY, MODERN FACILITIES, GLOBAL OPPORTUNITIES & A BRIGHT FUTURE AHEAD! 🎓✨</marquee>
+
+  <!-- Footer Contact Info -->
+  <footer>
+    <h2>Contact Information</h2>
+    <p><strong>Kalina Campus:</strong> Vidya Nagari, Kalina, Santacruz East, Mumbai, Maharashtra 400098</p>
+    <p><strong>Fort Campus:</strong> M.G. Road, Fort, Mumbai, Maharashtra 400032</p>
+    <p><strong>Phone (Kalina):</strong> <a href="tel:+912226543000">022‑26543000</a></p>
+    <p><strong>Phone (Fort):</strong> <a href="tel:+912222708700">022‑22708700</a></p>
+    <p><strong>Registrar Office:</strong> Registrar, University of Mumbai, M.G. Road, Fort, Mumbai – 400032</p>
+    <p><strong>Email:</strong> <a href="mailto:webmaster@ucc.mu.ac.in">webmaster@ucc.mu.ac.in</a></p>
+  </footer>
+
+</body>
+</html>

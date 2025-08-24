@@ -1,0 +1,59 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+.container1,
+.container2,
+.container3 {
+  display: flex;
+  height: 30vh;
+  padding: 12px;
+  margin: 12PX;
+  gap: 10PX;
+}
+
+.container1 .div1 {
+  background-color: rgb(64, 162, 253);
+
+}
+
+.container1 .div2 {
+  background-color: rgb(84, 197, 50);
+}
+
+.container1 .div3 {
+  background-color: rgb(155, 0, 0);
+}
+
+.container2 .div1 {
+  background-color: rgb(51, 134, 102);
+}
+
+.container2 .div2 {
+  background-color: rgb(31, 204, 204);
+}
+
+.container2 .div3 {
+  background-color: rgb(233, 125, 125);
+}
+
+.container3 .div1 {
+  background-color: rgb(51, 110, 189);
+}
+
+.container3 .div2 {
+  background-color: rgb(121, 145, 19);
+}
+
+.container3 .div3 {
+  background-color: rgb(155, 0, 121);
+}
+
+/* Common style for all .div1, .div2, .div3 inside any container */
+.container1 div,
+.container2 div,
+.container3 div {
+  width: 33.5%;
+  height: 30vh;
+}
